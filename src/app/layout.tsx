@@ -20,13 +20,8 @@ export const metadata: Metadata = {
   title: "Media Suranga Tutes Tracking | සුරංග ගමගේ",
   description: "A/L Mass Media - Suranga Gamage Tute Delivery Tracking System",
   icons: {
-    icon: [
-      { url: "/icon.png", type: "image/png" },
-      { url: "/favicon.ico", sizes: "any" },
-    ],
-    apple: [
-      { url: "/apple-icon.png", type: "image/png" },
-    ],
+    icon: [{ url: "/favicon.svg", type: "image/svg+xml" }],
+    shortcut: [{ url: "/favicon.svg", type: "image/svg+xml" }],
   },
 };
 
