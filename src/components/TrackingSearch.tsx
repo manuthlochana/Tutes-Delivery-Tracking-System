@@ -65,7 +65,7 @@ export function TrackingSearch() {
   return (
     <div className="w-full max-w-2xl mx-auto space-y-6 px-0.5 sm:px-1">
       {/* Search Input Box */}
-      <div className="bg-white border border-[#CBD5E1] rounded-2xl p-4 sm:p-7 shadow-sm">
+      <div className="bg-white border border-slate-200/80 rounded-2xl p-5 sm:p-7 shadow-xl shadow-sky-900/5">
         <form onSubmit={handleSearch} className="space-y-3.5">
           <label
             htmlFor="phone-search-input"
@@ -74,9 +74,9 @@ export function TrackingSearch() {
             දුරකථන අංකය (Mobile Number)
           </label>
 
-          <div className="relative flex items-center">
+          <div className="flex items-center gap-2 rounded-xl border border-slate-200 bg-slate-50/70 px-2.5 sm:px-3 focus-within:bg-white focus-within:border-sky-500 focus-within:ring-2 focus-within:ring-sky-500/20 transition-all">
             {/* Country Flag Badge */}
-            <div className="absolute left-2.5 sm:left-3 flex items-center gap-1 px-2 py-1 rounded-lg bg-[#F8FAFC] border border-[#CBD5E1] text-[11px] sm:text-xs font-bold text-[#0F172A] select-none">
+            <div className="flex items-center gap-1 px-2 py-1 rounded-lg bg-white border border-slate-200 text-[11px] sm:text-xs font-bold text-[#0F172A] select-none shrink-0 shadow-2xs">
               <span className="text-sm">🇱🇰</span>
               <span>+94</span>
             </div>
@@ -88,7 +88,7 @@ export function TrackingSearch() {
               value={phoneNumber}
               onChange={(e) => setPhoneNumber(e.target.value)}
               placeholder="ඔබගේ දුරකථන අංකය ඇතුළත් කරන්න (උදා: 071XXXXXXX)"
-              className="w-full h-12 sm:h-13 pl-20 sm:pl-22 pr-14 bg-white border border-[#CBD5E1] focus:border-[#0F172A] rounded-xl text-base sm:text-sm font-medium text-[#0F172A] placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-[#0F172A]/10 transition-all tabular-nums"
+              className="w-full h-12 sm:h-13 bg-transparent text-base sm:text-sm font-medium text-[#0F172A] placeholder:text-slate-400 focus:outline-none tabular-nums min-w-0"
               autoComplete="tel"
               required
             />
@@ -97,31 +97,31 @@ export function TrackingSearch() {
               <button
                 type="button"
                 onClick={() => setPhoneNumber("")}
-                className="absolute right-3 text-xs font-semibold text-slate-400 hover:text-[#0F172A] p-1.5 cursor-pointer"
+                className="text-xs font-semibold text-slate-400 hover:text-[#0F172A] px-1.5 py-1 cursor-pointer shrink-0"
               >
                 Clear
               </button>
             )}
           </div>
 
-          <div className="flex flex-wrap items-center justify-between gap-1 text-[11px] text-slate-500 pt-0.5 px-0.5">
-            <span>සම්පූර්ණ අංකය හෝ අවසන් අංක 4-9 ඇතුළත් කළ හැක.</span>
-            <span className="font-mono text-slate-400 tabular-nums">e.g. 0789094047, 9094047</span>
+          <div className="flex flex-wrap items-center justify-between gap-1 text-[11px] text-slate-500 px-0.5">
+            <span>සම්පූර්ණ අංකය හෝ අවසන් අංක 4-9 ඇතුළත් කරන්න</span>
+            <span className="font-mono text-slate-400 tabular-nums">උදා: 0789094047</span>
           </div>
 
           <button
             type="submit"
-            disabled={isPending || !phoneNumber.trim()}
-            className="w-full mt-1 py-3.5 px-5 bg-[#0F172A] hover:bg-slate-800 text-white font-semibold rounded-xl shadow-sm active:scale-[0.99] disabled:opacity-50 disabled:pointer-events-none transition-all flex items-center justify-center gap-2 text-sm sm:text-base min-h-[48px] touch-manipulation cursor-pointer"
+            disabled={isPending}
+            className="w-full mt-1 py-3.5 px-5 bg-[#0F172A] hover:bg-[#1E3A8A] text-white font-semibold rounded-xl shadow-md shadow-slate-900/15 active:scale-[0.99] disabled:opacity-60 disabled:pointer-events-none transition-all flex items-center justify-center gap-2 text-sm sm:text-base min-h-[50px] touch-manipulation cursor-pointer"
           >
             {isPending ? (
               <>
-                <div className="w-4 h-4 border-2 border-white/30 border-t-[#FACC15] rounded-full animate-spin shrink-0" />
+                <div className="w-4 h-4 border-2 border-white/30 border-t-amber-400 rounded-full animate-spin shrink-0" />
                 <span>පාර්සලය සොයමින් පවතී...</span>
               </>
             ) : (
               <>
-                <Search className="w-4 h-4 sm:w-5 sm:h-5 text-[#FACC15] shrink-0" />
+                <Search className="w-4 h-4 sm:w-5 sm:h-5 text-amber-400 shrink-0" />
                 <span>Tute එක පරීක්ෂා කරන්න (Track Parcel)</span>
                 <ArrowRight className="w-4 h-4 ml-0.5 shrink-0" />
               </>

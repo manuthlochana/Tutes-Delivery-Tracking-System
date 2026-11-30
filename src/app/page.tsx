@@ -1,15 +1,15 @@
 import { TrackingSearch } from "@/components/TrackingSearch";
-import { Zap, Truck, Shield, Video } from "lucide-react";
+import { Zap, Truck, Shield, Video, ExternalLink } from "lucide-react";
 
 export default function Home() {
   return (
     <div className="w-full min-h-screen overflow-x-hidden text-[#0F172A] flex flex-col justify-between">
       {/* Top Header */}
-      <header className="w-full border-b border-[#CBD5E1]/80 bg-white/85 backdrop-blur-md sticky top-0 z-50">
+      <header className="w-full border-b border-slate-200/80 bg-white/90 backdrop-blur-md sticky top-0 z-50">
         <div className="max-w-6xl mx-auto px-3.5 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-2">
           <div className="flex items-center gap-3 min-w-0">
-            {/* Video Camera Media Icon */}
-            <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-[#0F172A] flex items-center justify-center text-[#FACC15] shadow-sm shrink-0">
+            {/* Deep Navy Brand Icon Lockup */}
+            <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-[#0F172A] flex items-center justify-center text-amber-400 ring-1 ring-slate-900/10 shadow-sm shrink-0">
               <Video className="w-5 h-5 sm:w-6 sm:h-6" />
             </div>
 
@@ -19,19 +19,31 @@ export default function Home() {
                 <span className="text-base sm:text-lg font-bold tracking-tight text-[#0F172A] truncate">
                   සුරංග ගමගේ
                 </span>
-                <span className="text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded-full bg-[#FACC15] text-[#0F172A] shrink-0">
+                <span className="text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded-full bg-amber-100/90 text-[#0F172A] border border-amber-300/80 shrink-0">
                   A/L MASS MEDIA
                 </span>
               </div>
               <p className="text-[11px] sm:text-xs text-slate-500 font-medium truncate">
-                Tute Delivery Tracking Portal
+                Tute Delivery Tracking &bull; mediasuranga.lk
               </p>
             </div>
           </div>
 
-          <div className="hidden sm:flex items-center gap-2 text-xs font-semibold text-[#0F172A] bg-white px-3.5 py-1.5 rounded-full border border-[#CBD5E1] shadow-sm shrink-0">
-            <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-            <span>SL Post Live System</span>
+          <div className="flex items-center gap-2 shrink-0">
+            <a
+              href="https://mediasuranga.lk"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-xs font-semibold text-slate-600 hover:text-[#0F172A] inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full hover:bg-slate-100/80 transition-colors"
+            >
+              <span>mediasuranga.lk</span>
+              <ExternalLink className="w-3 h-3 shrink-0" />
+            </a>
+
+            <div className="hidden sm:flex items-center gap-2 text-xs font-semibold text-[#0F172A] bg-white px-3.5 py-1.5 rounded-full border border-[#CBD5E1] shadow-sm">
+              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+              <span>SL Post Live System</span>
+            </div>
           </div>
         </div>
       </header>
@@ -39,20 +51,23 @@ export default function Home() {
       {/* Main Hero & Search Container */}
       <main className="flex-1 max-w-4xl mx-auto px-3 sm:px-6 py-7 sm:py-14 w-full flex flex-col items-center">
         {/* Hero Title */}
-        <div className="text-center space-y-3 sm:space-y-4 max-w-2xl mx-auto mb-6 sm:mb-10 px-2">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-[#CBD5E1] shadow-sm text-[11px] font-semibold tracking-wide text-[#0F172A]">
-            <span className="w-2 h-2 rounded-full bg-[#FACC15] shrink-0" />
+        <div className="text-center space-y-3 sm:space-y-4 max-w-2xl mx-auto mb-6 sm:mb-9 px-2">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-slate-200 shadow-sm text-[11px] font-semibold tracking-wide text-[#0F172A]">
+            <span className="w-2 h-2 rounded-full bg-amber-400 shrink-0" />
             <span>MEDIA SURANGA &bull; A/L MASS MEDIA</span>
           </div>
 
-          <h1 className="text-2xl sm:text-4xl font-bold tracking-tight text-[#0F172A] leading-snug">
+          <h1 className="text-[1.6rem] sm:text-4xl font-extrabold tracking-tight text-[#0F172A] leading-tight">
             <span className="block">ඔබේ මාසික නිබන්ධන</span>
-            <span className="bg-[#FACC15] text-[#0F172A] px-3 py-1 rounded-lg inline-block mt-1.5 shadow-xs">
-              බෙදාහැරීමේ තත්ත්වය පරීක්ෂා කරන්න
+            <span className="block mt-1">
+              බෙදාහැරීමේ තත්ත්වය{" "}
+              <span className="relative inline-block whitespace-nowrap after:content-[''] after:absolute after:left-0 after:right-0 after:-bottom-1 after:h-1 after:rounded-full after:bg-amber-400">
+                පරීක්ෂා කරන්න
+              </span>
             </span>
           </h1>
 
-          <p className="text-xs sm:text-base text-slate-600 max-w-lg mx-auto font-medium leading-relaxed">
+          <p className="text-xs sm:text-base text-slate-600 max-w-lg mx-auto font-medium leading-relaxed pt-1">
             ලියාපදිංචි දුරකථන අංකය ඇතුළත් කර ශ්‍රී ලංකා තැපැල් (SL Post) හරහා ඔබේ Tute Pack එකේ සජීවී තත්ත්වය දැනගන්න.
           </p>
         </div>
